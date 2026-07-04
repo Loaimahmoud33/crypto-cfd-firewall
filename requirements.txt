@@ -1,0 +1,4 @@
+﻿pandas
+numpy
+MetaTrader5
+statsmodels
